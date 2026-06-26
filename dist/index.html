@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flowbase — No-Code AI Workflow Builder</title>
+    <meta
+      name="description"
+      content="Flowbase helps teams design AI-powered automations visually without writing code."
+    />
+    <script type="module" crossorigin src="/assets/index-dqm4lIMH.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D4yPowWt.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="navbar">
+        <a href="#" class="logo">
+          <div class="logo-dot"></div>
+          <span>flowbase</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+        <button type="button" class="btn btn-primary btn-sm start-free-btn">Start Free</button>
+      </header>
+
+      <main>
+        <section class="hero-section">
+          <span class="eyebrow">// AUTOMATION WITHOUT LIMITS</span>
+          <h1 class="section-title">Automation, without the code.</h1>
+          <p class="section-subtitle">
+            Connect your favorite apps, inject autonomous AI logic, and build complex enterprise workflows visually in minutes.
+          </p>
+
+          <div class="cta-group">
+            <button type="button" class="btn btn-primary start-free-btn">
+              <span>Start Building Free</span>
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
+              </svg>
+            </button>
+            <a href="#faq" class="btn btn-secondary">Book a Demo</a>
+          </div>
+
+          <div class="workspace-status" id="workspace-status">
+            <span class="status-pill">Workspace Ready</span>
+            <span class="status-text">Start a new workflow and build your first automation in seconds.</span>
+          </div>
+
+          <div class="dashboard-mockup">
+            <aside class="mockup-sidebar">
+              <div class="mockup-sidebar-stack">
+                <span class="sidebar-title">Triggers & Actions</span>
+                <div class="draggable-blocks">
+                  <div class="drag-block">
+                    <span class="drag-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                    <span>Trigger Node</span>
+                  </div>
+                  <div class="drag-block">
+                    <span class="drag-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none"><path d="M8 3h8M8 21h8M4 7c0-1.9 1.5-3.5 3.5-3.5h9c1.9 0 3.5 1.6 3.5 3.5v10c0 1.9-1.6 3.5-3.5 3.5h-9C5.5 20.5 4 18.9 4 17V7z" stroke="currentColor" stroke-width="1.8"/><path d="M8 8h8M8 12h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    </span>
+                    <span>AI Prompt Block</span>
+                  </div>
+                  <div class="drag-block">
+                    <span class="drag-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M7 3v4m10-4v4M6 7v10c0 1.7 1.3 3 3 3h6c1.7 0 3-1.3 3-3V7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    </span>
+                    <span>Smart Action</span>
+                  </div>
+                  <div class="drag-block">
+                    <span class="drag-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M7 4v3m10-3v3M6 7v8c0 2 1.8 3.5 4 3.5h4c2.2 0 4-1.5 4-3.5V7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    </span>
+                    <span>Integration</span>
+                  </div>
+                </div>
+              </div>
+
+              <button type="button" class="btn btn-primary btn-sm mockup-run-btn" id="mockup-run-btn">
+                <span class="mockup-run-label">▶ Run Workflow</span>
+              </button>
+            </aside>
+
+            <div class="mockup-canvas-area" id="mockup-canvas-area">
+              <svg class="connector-svg" id="workflow-svg"></svg>
+              <div id="workflow-nodes-container" class="workflow-nodes-container"></div>
+              <div class="ai-video-demo" id="ai-video-demo">
+                <div class="video-glow"></div>
+                <button type="button" class="video-panel" id="demo-play-btn">
+                  <div class="video-topbar">
+                    <span class="video-badge">AI Demo</span>
+                    <span class="video-live" id="demo-status">● Ready</span>
+                  </div>
+                  <div class="video-screen" id="demo-screen">
+                    <div class="video-wave"></div>
+                    <div class="video-wave wave-two"></div>
+                    <div class="video-caption" id="demo-caption">
+                      <strong>Generating video storyboard</strong>
+                      <span>Trigger → AI Vision → Social Publish</span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <section class="features-section" id="features">
+          <span class="eyebrow">// FEATURES</span>
+          <h2 class="section-title">Core capabilities designed for speed</h2>
+          <p class="section-subtitle">
+            Visual components that automate tasks, trigger events, and classify data autonomously.
+          </p>
+
+          <div class="bento-grid">
+            <div class="bento-card bento-card-1">
+              <div class="bento-card-bg-effect"></div>
+              <div class="bento-icon">⚡</div>
+              <h3 class="bento-title">Trigger Nodes</h3>
+              <p class="bento-desc">React instantly to events from 100+ services including Webhooks, Stripe, and Salesforce.</p>
+            </div>
+
+            <div class="bento-card bento-card-2">
+              <div class="bento-card-bg-effect"></div>
+              <div class="bento-icon">🧠</div>
+              <div>
+                <h3 class="bento-title">AI Logic Blocks</h3>
+                <p class="bento-desc">Embed autonomous intelligence directly into steps and classify data dynamically.</p>
+              </div>
+              <div class="bento-visual">
+                <div class="visual-logic-row"><span class="logic-accent-purple">🧠 AI:</span> Classify sentiment</div>
+                <div class="visual-logic-row"><span class="logic-accent-green">✓ Output:</span> “Highly Positive”</div>
+              </div>
+            </div>
+
+            <div class="bento-card bento-card-3" id="bento-smart-actions">
+              <div class="bento-card-bg-effect"></div>
+              <div class="bento-text-area">
+                <div class="bento-icon">🛠️</div>
+                <h3 class="bento-title">Smart Actions</h3>
+                <p class="bento-desc">Perform advanced actions: mutate databases, query vector graphs, or generate PDFs on the fly.</p>
+              </div>
+              <div class="bento-visual-horizontal">
+                <div class="visual-action-bar">
+                  <span>Query Database</span>
+                  <span class="visual-action-badge">SQL</span>
+                </div>
+                <div class="visual-action-bar">
+                  <span>Generate Report</span>
+                  <span class="visual-action-badge">PDF</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bento-card bento-card-4">
+              <div class="bento-card-bg-effect"></div>
+              <div class="bento-icon">🔌</div>
+              <h3 class="bento-title">100+ Integrations</h3>
+              <p class="bento-desc">Connect tools natively with out-of-the-box support for databases and cloud platforms.</p>
+            </div>
+
+            <div class="bento-card bento-card-5">
+              <div class="bento-card-bg-effect"></div>
+              <div class="bento-icon">🛡️</div>
+              <h3 class="bento-title">Version Control</h3>
+              <p class="bento-desc">Revert changes, tag releases, and maintain workflow environments securely.</p>
+            </div>
+
+            <div class="bento-card bento-card-6">
+              <div class="bento-card-bg-effect"></div>
+              <div class="bento-icon">👥</div>
+              <h3 class="bento-title">Team Collaboration</h3>
+              <p class="bento-desc">Co-edit workflows in real-time and share block libraries across teams.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="social-proof-section" id="about">
+          <div class="stats-row">
+            <div class="stat-item">
+              <div class="stat-number">10,000+</div>
+              <div class="stat-label">Workflows Automated</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">99.99%</div>
+              <div class="stat-label">Platform Uptime</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">50ms</div>
+              <div class="stat-label">Execution Latency</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">2M+</div>
+              <div class="stat-label">API Calls Processed</div>
+            </div>
+          </div>
+
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <p class="testimonial-quote">“Flowbase saved our engineering team 30+ hours a week in custom API integrations.”</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">AM</div>
+                <div class="author-info">
+                  <div class="author-name">Alex Miller</div>
+                  <div class="author-role">CTO at LinearScale</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <p class="testimonial-quote">“Building onboarding flows is now a visual process that marketing can adjust without waiting on developers.”</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">SR</div>
+                <div class="author-info">
+                  <div class="author-name">Sarah Jenkins</div>
+                  <div class="author-role">VP Product at DevSync</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <p class="testimonial-quote">“The premium feel isn’t just cosmetic — it makes complex logic faster than writing scripts.”</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">KK</div>
+                <div class="author-info">
+                  <div class="author-name">Karthik Krish</div>
+                  <div class="author-role">Lead Automation Architect</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="pricing-section" id="pricing">
+          <span class="eyebrow">// PRICING</span>
+          <h2 class="section-title">Flexible plans for growing teams</h2>
+          <p class="section-subtitle">Get started free, then scale as your workflow volume grows.</p>
+
+          <div class="pricing-controls">
+            <div class="pricing-toggle-wrap">
+              <button class="toggle-option active" data-billing="monthly">Monthly</button>
+              <button class="toggle-option" data-billing="annual">Annual</button>
+            </div>
+            <div class="currency-switcher">
+              <button class="currency-btn active" data-currency="usd">USD</button>
+              <button class="currency-btn" data-currency="eur">EUR</button>
+              <button class="currency-btn" data-currency="inr">INR</button>
+            </div>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="pricing-card">
+              <h3 class="plan-name">Starter</h3>
+              <p class="plan-desc">For early teams exploring AI automation.</p>
+              <div class="plan-price-wrapper">
+                <span class="plan-price" data-price-usd="29" data-price-eur="24" data-price-inr="2399">$29</span>
+                <span class="plan-price-period">/month</span>
+              </div>
+              <ul class="plan-features">
+                <li class="plan-feature-item">✓ 3 active workflows</li>
+                <li class="plan-feature-item">✓ 5 team members</li>
+                <li class="plan-feature-item">✓ AI prompt blocks</li>
+              </ul>
+              <a href="#" class="btn btn-secondary">Get Started</a>
+            </article>
+
+            <article class="pricing-card elevated">
+              <span class="pricing-badge">Most Popular</span>
+              <h3 class="plan-name">Growth</h3>
+              <p class="plan-desc">For scaling product and ops teams.</p>
+              <div class="plan-price-wrapper">
+                <span class="plan-price" data-price-usd="99" data-price-eur="84" data-price-inr="7999">$99</span>
+                <span class="plan-price-period">/month</span>
+              </div>
+              <ul class="plan-features">
+                <li class="plan-feature-item">✓ Unlimited workflows</li>
+                <li class="plan-feature-item">✓ Advanced integrations</li>
+                <li class="plan-feature-item">✓ Priority support</li>
+              </ul>
+              <a href="#" class="btn btn-primary">Choose Growth</a>
+            </article>
+
+            <article class="pricing-card">
+              <h3 class="plan-name">Enterprise</h3>
+              <p class="plan-desc">For large organizations with compliance needs.</p>
+              <div class="plan-price-wrapper">
+                <span class="plan-price" data-price-usd="249" data-price-eur="209" data-price-inr="19999">$249</span>
+                <span class="plan-price-period">/month</span>
+              </div>
+              <ul class="plan-features">
+                <li class="plan-feature-item">✓ SSO & audit logs</li>
+                <li class="plan-feature-item">✓ Dedicated success manager</li>
+                <li class="plan-feature-item">✓ Enterprise security</li>
+              </ul>
+              <a href="#" class="btn btn-secondary">Talk to Sales</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="faq-section" id="faq">
+          <span class="eyebrow">// FAQ</span>
+          <h2 class="section-title">Questions teams usually ask</h2>
+          <p class="section-subtitle">Everything you need to know before launching your first workflow.</p>
+
+          <div class="faq-list">
+            <div class="faq-row active">
+              <button class="faq-question-btn">
+                <span>Can I build workflows without writing code?</span>
+                <span class="faq-arrow">⌄</span>
+              </button>
+              <div class="faq-answer">Yes. Flowbase uses a visual canvas with nodes, triggers, and AI blocks so non-technical teams can launch automations quickly.</div>
+            </div>
+            <div class="faq-row">
+              <button class="faq-question-btn">
+                <span>Do you support enterprise integrations?</span>
+                <span class="faq-arrow">⌄</span>
+              </button>
+              <div class="faq-answer">Absolutely. You can connect CRMs, databases, Slack, email providers, and internal APIs through a single automation layer.</div>
+            </div>
+            <div class="faq-row">
+              <button class="faq-question-btn">
+                <span>Is there a free trial available?</span>
+                <span class="faq-arrow">⌄</span>
+              </button>
+              <div class="faq-answer">Yes, every plan includes a free trial so you can test your workflows before committing to a paid tier.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="cta-banner">
+          <div class="cta-banner-content">
+            <span class="eyebrow">// READY TO LAUNCH</span>
+            <h2 class="section-title">Build smarter automations in minutes.</h2>
+            <p class="section-subtitle">Start with a free workspace and bring your next AI-powered workflow to life.</p>
+            <div class="cta-group">
+              <button type="button" class="btn btn-primary start-free-btn">Start Free</button>
+              <a href="#faq" class="btn btn-secondary">See FAQ</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div class="modal-backdrop" id="start-free-modal" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+          <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close workspace launcher">×</button>
+          <p class="eyebrow">// START FREE</p>
+          <h3 id="modal-title">Create your workspace</h3>
+          <p class="modal-subtitle">Set up a workspace, name your first automation, and begin building right away.</p>
+          <form id="start-free-form" class="modal-form">
+            <input type="text" id="workspace-name" placeholder="Workspace name" required />
+            <input type="email" id="workspace-email" placeholder="Work email" required />
+            <textarea id="workspace-goal" placeholder="What would you like to automate?" rows="3"></textarea>
+            <button type="submit" class="btn btn-primary">Launch Workspace</button>
+          </form>
+          <div class="modal-success" id="modal-success" hidden>
+            <p>Workspace ready. Your first workflow board is now open and you can start building.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="footer-grid">
+          <div class="footer-brand-column">
+            <a href="#" class="logo">
+              <div class="logo-dot"></div>
+              <span>flowbase</span>
+            </a>
+            <p class="footer-brand-desc">Premium AI automation for modern teams that want more clarity, speed, and control.</p>
+          </div>
+          <div>
+            <h4 class="footer-column-title">Product</h4>
+            <ul class="footer-links">
+              <li class="footer-link-item"><a href="#features">Features</a></li>
+              <li class="footer-link-item"><a href="#pricing">Pricing</a></li>
+              <li class="footer-link-item"><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-column-title">Company</h4>
+            <ul class="footer-links">
+              <li class="footer-link-item"><a href="#about">About</a></li>
+              <li class="footer-link-item"><a href="#">Careers</a></li>
+              <li class="footer-link-item"><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-column-title">Resources</h4>
+            <ul class="footer-links">
+              <li class="footer-link-item"><a href="#">Docs</a></li>
+              <li class="footer-link-item"><a href="#">Blog</a></li>
+              <li class="footer-link-item"><a href="#">Community</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Flowbase. All rights reserved.</span>
+          <div class="social-links">
+            <a href="#" class="social-icon">X</a>
+            <a href="#" class="social-icon">in</a>
+            <a href="#" class="social-icon">GH</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+  </body>
+</html>
